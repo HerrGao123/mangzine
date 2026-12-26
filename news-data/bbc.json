@@ -1,67 +1,77 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-26T12:07:29.224971+00:00",
-  "count": 30,
+  "fetched_at": "2026-12-26T21:13:30.597741+00:00",
+  "count": 27,
   "articles": [
     {
       "source": "bbc",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+      "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 16:34:51 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 09:35:19 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
-      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+      "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 10:09:42 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 13:18:48 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 06:07:10 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man arrested on suspicion of Christmas Day murder",
-      "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
+      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 08:08:05 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 08:34:20 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Watch: Thousands gather on beaches for Christmas Day swims",
-      "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 08:09:46 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 16:45:35 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -71,47 +81,17 @@
       "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
       "author": "",
       "published": "Sat, 26 Dec 2026 00:00:29 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
       "author": "",
-      "published": "Fri, 25 Dec 2026 17:42:42 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Squeezable and stretchable - the year of the squishy",
-      "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 00:00:32 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "How to make money from unwanted Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 09:50:53 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
-      "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 00:00:55 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 20:33:37 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -121,7 +101,57 @@
       "summary": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
       "author": "",
       "published": "Sat, 26 Dec 2026 07:43:55 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+      "link": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 16:57:16 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 00:00:17 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 20:45:16 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Heavy rain and strong winds sweep in on Boxing Day",
+      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 20:38:06 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "author": "",
+      "published": "Sat, 26 Dec 2026 18:27:47 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -131,57 +161,17 @@
       "summary": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
       "author": "",
       "published": "Sat, 26 Dec 2026 09:29:57 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "Two men die in Christmas Day house fire",
-      "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 11:48:10 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 05:10:00 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 03:50:18 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "author": "",
-      "published": "Fri, 25 Dec 2026 21:01:04 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 00:07:34 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -191,7 +181,7 @@
       "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
       "author": "",
       "published": "Thu, 24 Dec 2026 00:09:06 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -201,7 +191,7 @@
       "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
       "author": "",
       "published": "Fri, 25 Dec 2026 01:25:04 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -211,7 +201,7 @@
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
       "author": "",
       "published": "Wed, 23 Dec 2026 00:01:37 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -221,7 +211,7 @@
       "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
       "author": "",
       "published": "Tue, 22 Dec 2026 00:01:13 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -231,7 +221,7 @@
       "summary": "The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.",
       "author": "",
       "published": "Sat, 19 Dec 2026 07:19:50 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +231,7 @@
       "summary": "Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.",
       "author": "",
       "published": "Thu, 24 Dec 2026 11:32:55 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -251,7 +241,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
@@ -261,47 +251,27 @@
       "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "author": "",
       "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "After the opportunity to rate players has closed, the score displayed represents the average from all the submissions by BBC Sport users.",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 08:28:00 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 19:34:43 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     },
     {
       "source": "bbc",
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "title": "Bavuma battles before England dismiss South Africa for 247",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+      "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 08:53:15 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 10:13:49 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The reasons behind Liverpool's curious running stats",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 06:25:23 GMT",
-      "fetched_at": "2026-12-26T12:07:27.433977+00:00"
+      "published": "Sat, 26 Dec 2026 16:04:16 GMT",
+      "fetched_at": "2026-12-26T21:13:24.666711+00:00"
     }
   ]
 }
