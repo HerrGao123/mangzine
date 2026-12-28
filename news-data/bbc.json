@@ -1,7 +1,7 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-27T21:41:40.260647+00:00",
-  "count": 29,
+  "fetched_at": "2026-12-28T03:54:54.123132+00:00",
+  "count": 33,
   "articles": [
     {
       "source": "bbc",
@@ -11,7 +11,37 @@
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "author": "",
       "published": "Sun, 27 Dec 2026 17:51:10 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 22:57:46 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 23:45:03 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -21,7 +51,7 @@
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "author": "",
       "published": "Sun, 27 Dec 2026 19:16:26 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -31,17 +61,17 @@
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
       "author": "",
       "published": "Sun, 27 Dec 2026 19:07:14 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
-      "title": "Two police motorcyclists seriously injured in M40 crash",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "author": "",
-      "published": "Sun, 27 Dec 2026 19:55:12 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -50,8 +80,8 @@
       "full_text": "",
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "author": "",
-      "published": "Sun, 27 Dec 2026 21:08:48 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -61,107 +91,27 @@
       "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
       "author": "",
       "published": "Sun, 27 Dec 2026 15:45:04 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "title": "Colder air to return to UK this week with chances for snow",
+      "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
       "author": "",
-      "published": "Sun, 27 Dec 2026 18:18:37 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Mon, 28 Dec 2026 03:12:53 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
-      "title": "Tributes to men killed in Christmas Day house fire",
-      "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+      "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
       "author": "",
-      "published": "Sun, 27 Dec 2026 19:27:49 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "US northeast braces for another powerful winter storm",
-      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 17:48:06 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Man charged with murder of teen stabbed in Eltham",
-      "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 15:14:10 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
-      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "How much attention did you pay to what happened in the world between July and September?",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 23:51:05 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Korean food is having a global moment but is struggling at home",
-      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 23:05:52 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Deluxe albums are keeping us hooked - for better or worse",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 07:36:04 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Five WSL players we should all know about for 2027",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 08:35:14 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 13:34:38 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 15:37:15 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Sun, 27 Dec 2026 21:44:15 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -171,7 +121,107 @@
       "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
       "author": "",
       "published": "Sun, 27 Dec 2026 18:22:24 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 02:36:18 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "How much attention did you pay to what happened in the world over the last three months of 2026.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 01:01:56 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 00:45:30 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+      "link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A first look at what is dominating Monday's front page headlines.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 00:53:17 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 22:37:54 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 15:14:10 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "US northeast braces for another powerful winter storm",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 22:04:40 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 21:55:31 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 19:55:12 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 13:34:38 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -181,37 +231,17 @@
       "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "author": "",
       "published": "Sun, 27 Dec 2026 08:33:11 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "summary": "How much attention did you pay to what happened in the world between July and September?",
       "author": "",
-      "published": "Sun, 27 Dec 2026 12:01:12 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 10:29:17 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 18:01:34 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Sat, 26 Dec 2026 23:51:05 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -221,17 +251,7 @@
       "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
       "author": "",
       "published": "Thu, 24 Dec 2026 00:09:06 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-      "author": "",
-      "published": "Sat, 26 Dec 2026 00:00:29 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +261,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -251,17 +271,37 @@
       "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "author": "",
       "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
-      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-      "full_text": "After the opportunity to rate players has closed, the score displayed represents the average from all the submissions by BBC Sport users.",
-      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
       "author": "",
-      "published": "Sun, 27 Dec 2026 21:09:17 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Sun, 27 Dec 2026 23:21:56 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 23:01:46 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Greaves makes history with win to reach last 16",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 23:45:03 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
@@ -271,27 +311,27 @@
       "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
       "author": "",
       "published": "Sun, 27 Dec 2026 21:11:37 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     },
     {
       "source": "bbc",
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-      "full_text": "After the opportunity to rate players has closed, the score displayed represents the average from all the submissions by BBC Sport users.",
-      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-      "author": "",
-      "published": "Sun, 27 Dec 2026 21:30:23 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+      "title": "Woods wants to play majors in 2027 after 'long journey'",
+      "link": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
+      "summary": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
       "author": "",
-      "published": "Sun, 27 Dec 2026 16:40:12 GMT",
-      "fetched_at": "2026-12-27T21:41:34.099230+00:00"
+      "published": "Sun, 27 Dec 2026 22:11:59 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "author": "",
+      "published": "Sun, 27 Dec 2026 23:56:04 GMT",
+      "fetched_at": "2026-12-28T03:54:51.961258+00:00"
     }
   ]
 }
