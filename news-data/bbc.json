@@ -1,8 +1,38 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-28T15:07:29.738042+00:00",
-  "count": 29,
+  "fetched_at": "2026-12-29T01:22:20.707747+00:00",
+  "count": 32,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 21:15:46 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 20:12:48 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
     {
       "source": "bbc",
       "title": "What we know so far about US attack on Cuba",
@@ -10,18 +40,38 @@
       "full_text": "",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 14:23:43 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 20:28:25 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "UK 'concerned' after US military strike on Cuba",
+      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
       "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
+      "summary": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
       "author": "",
-      "published": "Mon, 28 Dec 2026 13:51:14 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 21:49:34 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 20:03:17 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "British couple in Iran sign letter appealing for help",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 18:24:06 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
@@ -31,47 +81,17 @@
       "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
       "author": "",
       "published": "Mon, 28 Dec 2026 10:58:53 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-      "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+      "title": "Sir Tony Robinson to join EastEnders for special appearance",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 09:09:15 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 14:56:00 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-      "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 04:29:56 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 03:37:58 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 20:00:02 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
@@ -81,107 +101,17 @@
       "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
       "author": "",
       "published": "Mon, 28 Dec 2026 14:16:14 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+      "title": "Brilliant Bedingham leaves England needing history",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "How much attention did you pay to what happened in the world over the last three months of 2026?",
+      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 01:01:56 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The athlete who made history 11 seconds too late",
-      "link": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 11:14:28 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 10:02:37 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
-      "link": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 07:20:50 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 09:25:52 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "I was love-bombed and stalked on Snapchat",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 06:18:58 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Colder air to return to UK this week with chances for snow",
-      "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 03:12:53 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-      "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 07:33:01 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Man in court accused of Christmas Day murder",
-      "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 13:59:20 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Couple in Iran sign open letter appealing for help",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
-      "author": "",
-      "published": "Mon, 28 Dec 2026 14:25:12 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 16:06:35 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
@@ -191,67 +121,37 @@
       "summary": "Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.",
       "author": "",
       "published": "Mon, 28 Dec 2026 12:02:11 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-      "link": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 10:32:44 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Tue, 29 Dec 2026 00:02:30 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "Japan executes man who stabbed 19 people in a care home",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
       "author": "",
-      "published": "Mon, 28 Dec 2026 07:15:27 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 14:56:00 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+      "title": "I travelled six hours a day to watch my husband die",
+      "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "How much attention did you pay to what happened in the world between July and September?",
+      "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
       "author": "",
-      "published": "Sat, 26 Dec 2026 23:51:05 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
-      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 00:09:06 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Download now",
-      "link": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
-      "author": "",
-      "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "full_text": "",
-      "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 21:34:45 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
@@ -261,37 +161,167 @@
       "summary": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
       "author": "",
       "published": "Mon, 28 Dec 2026 11:14:28 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+      "title": "I was love-bombed and stalked on Snapchat",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "summary": "Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 12:02:20 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 06:18:58 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "title": "Hibs hit with double stand closure over pyro displays",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Loans have become big business for clubs in the Premier League.",
+      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 08:46:22 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 15:30:19 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     },
     {
       "source": "bbc",
-      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+      "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+      "link": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+      "summary": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
       "author": "",
-      "published": "Mon, 28 Dec 2026 07:15:18 GMT",
-      "fetched_at": "2026-12-28T15:07:21.246144+00:00"
+      "published": "Mon, 28 Dec 2026 21:34:38 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 17:40:29 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Former fetish club site could reopen as church",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 19:53:59 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Jake Paul considering retirement after knockout defeat on Christmas Eve",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 16:05:27 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Colder air to return to UK this week with chances for snow",
+      "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 03:12:53 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+      "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 04:29:56 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Download now",
+      "link": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "author": "",
+      "published": "Wed, 30 Apr 2025 14:04:28 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+      "full_text": "",
+      "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 19:06:37 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Second seed Van Veen out after superb Gurney comeback",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 23:10:35 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Horner in the running to be Ferrari team boss",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 16:25:32 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 19:25:37 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 16:21:26 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "McParland hat-trick helps Northampton past Quins",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+      "author": "",
+      "published": "Mon, 28 Dec 2026 19:47:10 GMT",
+      "fetched_at": "2026-12-29T01:22:18.691440+00:00"
     }
   ]
 }
